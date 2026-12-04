@@ -13,7 +13,7 @@ pipeline{
         checkout scm
       }
     }
-    stage('2. Application Build & Test'){{
+    stage('2. Application Build & Test'){
       steps{
         bat 'python -m py_compile app.py'
       }
